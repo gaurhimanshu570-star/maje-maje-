@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #ffd1ff);
+    overflow: hidden;
+}
+
+.hearts {
+    position: fixed;
+    top: 20px;
+    font-size: 30px;
+    animation: float 3s infinite alternate;
+}
+
+.page {
+    display: none;
+    width: 90%;
+    max-width: 430px;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 40px #0002;
+}
+
+.page.active {
+    display: block;
+    animation: appear .5s ease;
+}
+
+.emoji {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #ff4081;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    background: #ff4081;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform .2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+.buttons {
+    position: relative;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#yesBtn {
+    background: #ff2678;
+    z-index: 2;
+    position: relative;
+}
+
+#noBtn {
+    background: #777;
+    position: relative;
+    z-index: 3;
+}
+
+#popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.popup-content {
+    width: 90%;
+    max-width: 370px;
+    background: white;
+    border-radius: 25px;
+    padding: 35px 20px;
+    text-align: center;
+    animation: appear .5s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(15px); }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Rigvida ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hearts">❤️ 💗 💕 💖</div>
+
+    <section class="page active" id="page1">
+        <div class="emoji">🌸</div>
+        <h1>Hey Rigvida! ❤️</h1>
+        <p>Ek special insaan ke liye<br>ek special website banayi hai! 🥰</p>
+        <p>Ready ho ek cute si journey ke liye?</p>
+        <button onclick="nextPage(2)">Let's Go 💗</button>
+    </section>
+
+    <section class="page" id="page2">
+        <div class="emoji">🧸</div>
+        <h1>Something Special!</h1>
+        <p>Pata hai Rigvida...<br>Tumhari smile ka koi competition nahi hai! 💕<br><br>Hamesha aise hi khush rehna! ✨</p>
+        <button onclick="nextPage(3)">Aage Dekho ❤️</button>
+    </section>
+
+    <section class="page" id="page3">
+        <div class="emoji">🎀</div>
+        <h1>One Last Thing!</h1>
+        <p>Itni tareef kar di tumhari...<br>Ab ek chhota sa kaam bhi hai! 😂<br><br>Ready for the surprise?</p>
+        <button onclick="nextPage(4)">Surprise Dekhao 🎁</button>
+    </section>
+
+    <section class="page" id="page4">
+        <div class="emoji">🏋️‍♀️💸</div>
+        <h1>GYM FEE NOTICE!</h1>
+        <p>Dear Rigvida ji ❤️<br><br>meri  Gym Fees Pending Hai! 😂<br><br>Kripya meri fees jama karein.<br>Payment option select karne ke liye mujhe phone kr dena !</p>
+        <div class="buttons">
+            <button id="yesBtn" onclick="paymentSuccess()">YES 😂</button>
+            <button id="noBtn" onclick="moveNo()">NO 😭</button>
+        </div>
+    </section>
+
+    <div id="popup">
+        <div class="popup-content">
+            <div class="emoji">🎉💗</div>
+            <h1>Thank You Rigvida!</h1>
+            <p>Gym Fees Successfully Vasool Ho Gayi! 😂<br><br>Ab payment nahi, party banti hai! 🥳<br><br>Love You! ❤️</p>
+            <button onclick="closePopup()">Close 💕</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
